@@ -412,7 +412,7 @@ export default function Brandsgrid() {
         <div className="mb-7 flex items-end justify-between border-b border-neutral-200 pb-5 sm:mb-9">
           <div>
             <p className="mb-2 text-[9px] font-medium uppercase tracking-[0.28em] text-neutral-400">
-              THE DRIPPED DISTRICT / OUR SELECTION
+              MAYNES FASHION / OUR SELECTION
             </p>
 
             <h2 className="text-[21px] font-semibold uppercase tracking-[-0.7px] sm:text-[26px]">
@@ -503,7 +503,7 @@ export default function Brandsgrid() {
           </span>
 
           <span className="text-[8px] uppercase tracking-[0.16em] text-neutral-400">
-            THE DRIPPED DISTRICT
+            MAYNES FASHION
           </span>
         </div>
       </div>
