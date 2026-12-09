@@ -68,7 +68,7 @@ const brands: BrandItem[] = [
     name: "Louis Vuitton",
     href: "/brands/louis-vuitton",
     logo: (
-      <span className="font-serif text-[23px] font-medium tracking-[0.04em]">
+      <span className="block max-w-full whitespace-nowrap text-center font-serif text-[clamp(13px,2vw,18px)] font-bold  leading-none tracking-[0.01em]">
         LOUIS VUITTON
       </span>
     ),
@@ -77,7 +77,7 @@ const brands: BrandItem[] = [
     name: "Chrome Hearts",
     href: "/brands/chrome-hearts",
     logo: (
-      <span className="font-serif text-[17px] font-bold tracking-[0.02em]">
+      <span className="font-serif text-[15px] font-bold tracking-[0.02em]">
         CHROME HEARTS
       </span>
     ),
