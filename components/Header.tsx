@@ -18,6 +18,7 @@ import {
   UserRound,
   X,
 } from "lucide-react";
+import Image from "next/image";
 // Keep the existing cart trigger commented until the cart drawer is ready to be enabled.
 // import { ShopifyCartTrigger } from "./ShopifyCartProvider";
 
@@ -660,12 +661,13 @@ export default function Header() {
             aria-label="Maynes Fashion home"
             className="group justify-self-center text-center leading-none"
           >
-            <span className="block whitespace-nowrap text-[19px] font-black uppercase tracking-[-0.075em] text-[#171717] transition-opacity group-hover:opacity-65 sm:text-[24px] md:text-[29px]">
-              MAYNES
-            </span>
-            <span className="mt-[5px] block pl-[0.34em] text-[8px] font-semibold uppercase tracking-[0.48em] text-black/75 sm:text-[9px] md:text-[10px]">
-              FASHION
-            </span>
+            <Image
+              src="/logo.webp"
+              alt="Maynes Fashion"
+              className="mx-auto w-[80px] md:w-[110px] h-auto"
+              width={110}
+              height={25}
+            />
             <span className="mx-auto mt-[9px] block h-[2px] w-7 bg-black transition-all duration-300 group-hover:w-12" />
           </Link>
 
