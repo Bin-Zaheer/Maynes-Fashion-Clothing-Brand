@@ -1,113 +1,68 @@
 "use client";
 
-import React from "react";
 import Link from "next/link";
 
 interface BrandItem {
   name: string;
   href: string;
-  logo: React.ReactNode;
+  logo: string;
 }
 
 const brands: BrandItem[] = [
   {
     name: "Loro Piana",
     href: "/brands/loro-piana",
-    logo: (
-      <span className="font-serif italic text-[19px] tracking-tight">
-        Loro Piana
-      </span>
-    ),
+    logo: "https://upload.wikimedia.org/wikipedia/commons/9/9d/Loro_Piana_logo.png",
   },
   {
     name: "Hermès",
     href: "/brands/hermes",
-    logo: (
-      <span className="font-serif text-[22px] font-medium tracking-[0.12em]">
-        HERMÈS
-      </span>
-    ),
+    logo: "https://upload.wikimedia.org/wikipedia/commons/f/f2/Hermes_Logo.png",
   },
   {
     name: "Goyard",
     href: "/brands/goyard",
-    logo: (
-      <span className="font-serif text-[21px] font-semibold tracking-[0.12em]">
-        GOYARD
-      </span>
-    ),
+    logo: "https://upload.wikimedia.org/wikipedia/commons/3/30/Logo_Goyard.png",
   },
   {
     name: "Chanel",
     href: "/brands/chanel",
-    logo: (
-      <span className="font-serif text-[25px] font-medium tracking-[0.2em]">
-        CHANEL
-      </span>
-    ),
+    logo: "https://storage.rainbrand.com/storage/v1/object/public/public-assets/brand-guidelines/chanel/chanel-logo.png?download=chanel-logo.png",
   },
   {
     name: "Moncler",
     href: "/brands/moncler",
-    logo: (
-      <span className="font-sans text-[20px] font-black tracking-[0.17em]">
-        MONCLER
-      </span>
-    ),
+    logo: "https://companieslogo.com/img/orig/MONC.MI_BIG-4103f14f.png?download=true&t=1720244492",
   },
   {
     name: "Dior",
     href: "/brands/dior",
-    logo: (
-      <span className="font-serif text-[26px] font-normal tracking-[0.04em]">
-        Dior
-      </span>
-    ),
+    logo: "https://upload.wikimedia.org/wikipedia/commons/8/8d/Dior_Logo.png",
   },
   {
     name: "Louis Vuitton",
     href: "/brands/louis-vuitton",
-    logo: (
-      <span className="block max-w-full whitespace-nowrap text-center font-serif text-[clamp(13px,2vw,18px)] font-bold  leading-none tracking-[0.01em]">
-        LOUIS VUITTON
-      </span>
-    ),
+    logo: "https://upload.wikimedia.org/wikipedia/commons/e/ec/Louis_Vuitton_logo.png",
   },
   {
     name: "Chrome Hearts",
     href: "/brands/chrome-hearts",
-    logo: (
-      <span className="font-serif text-[15px] font-bold tracking-[0.02em]">
-        CHROME HEARTS
-      </span>
-    ),
+    logo: "https://storage.rainbrand.com/storage/v1/object/public/public-assets/brand-guidelines/chrome-hearts/chrome-hearts-logo.png?download=chrome-hearts-logo.png",
   },
   {
     name: "Saucony",
     href: "/brands/saucony",
-    logo: (
-      <span className="font-sans text-[23px] font-black italic tracking-[-0.07em]">
-        SAUCONY
-      </span>
-    ),
+    logo: "https://www.liblogo.com/img-logo/sa3454sb51-saucony-logo-saucony-png-solydes-do.png",
   },
   {
     name: "Nike",
     href: "/brands/nike",
-    logo: (
-      <span className="font-sans text-[27px] font-black italic tracking-[-0.07em]">
-        NIKE
-      </span>
-    ),
+    logo: "https://storage.rainbrand.com/storage/v1/object/public/public-assets/brand-guidelines/nike/nike-logo.png?download=nike-logo.png",
   },
   {
     name: "ASICS",
     href: "/brands/asics",
-    logo: (
-      <span className="font-sans text-[24px] font-black italic tracking-[-0.04em]">
-        ASICS
-      </span>
-    ),
+    logo: "https://upload.wikimedia.org/wikipedia/commons/2/23/AsicsLogo.png",
   },
 ];
 
@@ -148,7 +103,7 @@ export default function Brandsgrid() {
         </div>
 
         {/* PREMIUM BRAND GRID */}
-        <div className="grid grid-cols-2 gap-px overflow-hidden  bg-[#ffffff] sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 xl:grid-cols-8">
+        <div className="grid grid-cols-2 gap-px overflow-hidden bg-[#ffffff] sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 xl:grid-cols-8">
           {brands.map((brand) => (
             <Link
               key={brand.name}
@@ -160,9 +115,15 @@ export default function Brandsgrid() {
               {/* HOVER DETAIL */}
               <span className="pointer-events-none absolute inset-x-4 top-0 h-px origin-left scale-x-0 bg-neutral-900 transition-transform duration-500 group-hover:scale-x-100" />
 
-              {/* BRAND WORDMARK */}
+              {/* ORIGINAL BRAND LOGO */}
               <div className="flex h-12 w-full items-center justify-center whitespace-nowrap text-neutral-900 transition-transform duration-500 ease-out group-hover:scale-105">
-                {brand.logo}
+                <img
+                  src={brand.logo}
+                  alt={`${brand.name} logo`}
+                  loading="lazy"
+                  decoding="async"
+                  className="max-h-12 max-w-[90%] w-auto object-contain"
+                />
               </div>
 
               {/* BRAND NAME */}
